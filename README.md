@@ -2,6 +2,8 @@
 
 I work on AI, computer vision and large language models. I also build and publish mobile apps and games.
 
+[LinkedIn](https://www.linkedin.com/in/r%C4%B1dvan-umut-%C3%BCnal-66a98a264/)
+
 - **AI and edge AI:** training models and running them in real time on small devices, without a server
 - **Computer vision:** object detection and tracking, model serving with TensorRT and Triton
 - **LLMs:** building and training GPT-style models with PyTorch
